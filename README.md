@@ -1,4 +1,4 @@
-# 🛍️ E-Commerce Customer Segmentation Pipeline
+# E-Commerce Customer Segmentation Pipeline
 
 An automated, no-data-team-required customer segmentation tool for small-to-mid
 e-commerce stores. Upload any messy CSV/Excel export (Shopify, WooCommerce,
@@ -8,7 +8,7 @@ custom) and get back labeled customer segments with recommended marketing action
 
 ---
 
-## ✨ What it does
+## What it does
 
 | Stage | Capability |
 |-------|------------|
@@ -22,7 +22,7 @@ custom) and get back labeled customer segments with recommended marketing action
 
 ---
 
-## 🚀 Setup
+## Setup
 
 ```bash
 # 1. Create & activate the virtual environment
@@ -41,7 +41,7 @@ cp .env.template .env
 
 ---
 
-## ▶️ Running (interfaces — added in later phases)
+## Running (interfaces — added in later phases)
 
 ```bash
 # Streamlit dashboard (Phase 7)
@@ -50,7 +50,7 @@ streamlit run app.py
 
 ---
 
-## 🗂️ Project structure
+## Project structure
 
 ```
 proctor/
@@ -79,14 +79,14 @@ proctor/
 
 ---
 
-## 🔒 Internal schema
+## Internal schema
 
 **Required:** `customer_id`, `order_id`, `order_date`, `order_value`
 **Optional:** `quantity`, `product_category`, `customer_email`, `signup_date`, `support_tickets`
 
 ---
 
-## 🧩 Segments & actions
+##  Segments & actions
 
 The pipeline assigns each customer to one of five personas, each mapped to a
 recommended action, channel, and priority (see `ACTION_MAP` in `config.py`):
