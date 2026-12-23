@@ -2,7 +2,7 @@
 test_revenue.py — unit tests for the Revenue Impact compute functions.
 
 Verifies revenue-concentration percentages and CLV-at-risk math against a small
-synthetic fixture with known answers, plus edge cases (zero/missing values, no
+synthetic fixture with known answers, plus edge cases (zero or missing values, no
 at-risk segment match).
 
 Run:  python -m pytest tests/test_revenue.py     (or)  python tests/test_revenue.py
