@@ -152,8 +152,6 @@ Cust_ID,Order_id,invoice_date,Category,Qty,Unit_Price,Email,Signup_Date
 10386,536031,06/13/2026,Home,4,167.44,customer10085@gmail.com,10/16/2024
 10202,598309,06/26/2026,Apparel,2,58.23,customer10693@outlook.com,06/16/2026
 10076,556036,12/23/2024,Electronics,4,110.39,customer10521@outlook.com,04/15/2023
-10371,558054,08/30/2024,Toys,3,101.58,customer10319@outlook.com,10-12-2023
-10153,594197,12-12-2023,Beauty,4,127.47,customer10373@yahoo.com,12-08-2023
 11633,519855,11-02-2024,Books,4,100.45,customer10347@gmail.com,04/28/2023
 10135,590638,08/23/2024,Beauty,1,8.5,customer12932@outlook.com,03/27/2024
 10445,581218,03/13/2024,Sports,2,97.18,customer10523@gmail.com,03-09-2024
