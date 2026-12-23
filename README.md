@@ -97,4 +97,4 @@ recommended action, channel, and priority (see `ACTION_MAP` in `config.py`):
 ## 📈 Tech stack
 
 pandas · scikit-learn · openai (OpenRouter) · streamlit · joblib ·
-umap-learn · shap · openpyxl · plotly · python-dotenv
+umap-learn  · openpyxl · plotly · python-dotenv
