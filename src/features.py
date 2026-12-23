@@ -15,7 +15,7 @@ from config import CLV_MARGIN
 
 
 def _snapshot_date(clean_df: pd.DataFrame, snapshot=None) -> pd.Timestamp:
-    """Resolve the RFM snapshot date (default = latest order date in the data)."""
+    """Resolve  RFM snapshot date (default = latest order date in the data)."""
     if snapshot is not None:
         return pd.Timestamp(snapshot)
     return clean_df["order_date"].max()
